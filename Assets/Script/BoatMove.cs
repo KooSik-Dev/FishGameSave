@@ -1,11 +1,12 @@
+using System;
 using UnityEngine;
 
 public class BoatMove : MonoBehaviour
 {
-    private Vector3 startPosition;
-    private Vector3 endPosition;
-    private float timer = 0f;
-    bool move = false;
+
+    private float BoatSpeed = 20f;
+    private float BoatSpinSpeed = 60f;
+
     void Start()
     {
 
@@ -14,25 +15,18 @@ public class BoatMove : MonoBehaviour
 
     void Update()
     {
-        if (move)
-        {
-            transform.position = Vector3.Lerp(startPosition, endPosition, timer);
-            if (timer >= 3f)
-                timer = 3f;
-            else
-                timer += Time.deltaTime;
-        }
+        BoatMoves();
     }
 
-    private void OnCollisionEnter(Collision collision)
+    public void BoatMoves()
     {
-        if (collision.gameObject.tag == "Player")
-        {
-            collision.gameObject.transform.parent = transform;
-            collision.gameObject.transform.localPosition = new Vector3(0, 0.5f, 0);
-            startPosition = transform.position;
-            endPosition = new Vector3(123f, 59.2400017f, 53f);
-            move = true;
-        }
+        float Xmove = Input.GetAxisRaw("Horizontal");
+        float Zmove = Input.GetAxis("Vertical");
+
+        Vector3 ZmovePlayer = new Vector3(-Zmove * BoatSpeed * Time.deltaTime, 0, 0);
+        transform.Translate(ZmovePlayer);
+
+        float y = Input.GetAxisRaw("Horizontal");
+        transform.Rotate(0, Xmove * BoatSpinSpeed * Time.deltaTime, 0);
     }
 }

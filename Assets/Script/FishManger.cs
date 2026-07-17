@@ -23,6 +23,6 @@ public class FishManger : MonoBehaviour
 
     void Update()
     {
-        
+
     }
 }
