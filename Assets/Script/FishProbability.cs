@@ -9,25 +9,25 @@ public class FishProbability : MonoBehaviour
     public TextMeshProUGUI MythicalFIshText;
     public TextMeshProUGUI LegendaryFishText;
 
-    private int SmallCommonFish = 0;
-    private int MediumCommonFish = 0;
-    private int LargeCommonFish = 0;
+    public int SmallCommonFish = 0;
+    public int MediumCommonFish = 0;
+    public int LargeCommonFish = 0;
 
-    private int SmallRareFish = 0;
-    private int MediumRareFish = 0;
-    private int LargeRareFish = 0;
+    public int SmallRareFish = 0;
+    public int MediumRareFish = 0;
+    public int LargeRareFish = 0;
 
-    private int SmallEpicFish = 0;
-    private int MediumEpicFish = 0;
-    private int LargeEpicFish = 0;
+    public int SmallEpicFish = 0;
+    public int MediumEpicFish = 0;
+    public int LargeEpicFish = 0;
 
-    private int SmallMythicalFIsh = 0;
-    private int MediumMythicalFIsh = 0;
-    private int LargeMythicalFIsh = 0;
+    public int SmallMythicalFIsh = 0;
+    public int MediumMythicalFIsh = 0;
+    public int LargeMythicalFIsh = 0;
 
-    private int SmallLegendaryFish = 0;
-    private int MediumLegendaryFish = 0;
-    private int LargeLegendaryFish = 0;
+    public int SmallLegendaryFish = 0;
+    public int MediumLegendaryFish = 0;
+    public int LargeLegendaryFish = 0;
 
 
     public GameObject FishReceived;
@@ -41,12 +41,7 @@ public class FishProbability : MonoBehaviour
     public float Wind = 0;
     public float Storm = 0;
 
-
     public float successRate = 0.05f;
-    void Start()
-    {
-
-    }
 
 
     void Update()
@@ -81,382 +76,382 @@ public class FishProbability : MonoBehaviour
             if (check == 0)
             {
 
-            if (Clear == 1)
-            {
-                if (rr > 0f && rr < 0.375f)
+                if (Clear == 1)
                 {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    if (rr > 0f && rr < 0.375f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallCommonFish += 1;
-                        Debug.Log("Small CommonFish");
-                    }
-                    else if(aa > 0.333333f && aa < 0.666666f)
-                    {
+                            Debug.Log("Small CommonFish");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumCommonFish += 1;
-                        Debug.Log("Medium CommonFish");
-                    }
-                    else if(aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium CommonFish");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeCommonFish += 1;
-                        Debug.Log("Large CommonFish");
+                            Debug.Log("Large CommonFish");
+                        }
                     }
-                }
-                if (rr > 0.375f && rr < 0.6666666666666667f)
-                {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    if (rr > 0.375f && rr < 0.6666666666666667f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallRareFish += 1;
-                        Debug.Log("Small RareFish;");
-                    }
-                    else if (aa > 0.333333f && aa < 0.666666f)
-                    {
+                            Debug.Log("Small RareFish;");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumRareFish += 1;
-                        Debug.Log("Medium RareFish;");
-                    }
-                    else if (aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium RareFish;");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeRareFish += 1;
-                        Debug.Log("Large RareFish;");
+                            Debug.Log("Large RareFish;");
+                        }
                     }
-                }
-                else if (rr > 0.6666666666666667f && rr < 0.875f)
-                {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    else if (rr > 0.6666666666666667f && rr < 0.875f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallEpicFish += 1;
-                        Debug.Log("Small EpicFish");
-                    }
-                    else if (aa > 0.333333f && aa < 0.666666f)
-                    {
+                            Debug.Log("Small EpicFish");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumEpicFish += 1;
-                        Debug.Log("Medium EpicFish");
-                    }
-                    else if (aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium EpicFish");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeEpicFish += 1;
-                        Debug.Log("Large EpicFish");
+                            Debug.Log("Large EpicFish");
+                        }
                     }
-                }
-                else if(rr > 0.875f && rr < 1f)
-                {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    else if (rr > 0.875f && rr < 1f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallMythicalFIsh += 1;
-                        Debug.Log("Small MythicalFIsh");
-                    }
-                    else if (aa > 0.333333f && aa < 0.666666f)
-                    {
+                            Debug.Log("Small MythicalFIsh");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumMythicalFIsh += 1;
-                        Debug.Log("Medium MythicalFIsh");
-                    }
-                    else if (aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium MythicalFIsh");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeMythicalFIsh += 1;
-                        Debug.Log("Large MythicalFIsh");
+                            Debug.Log("Large MythicalFIsh");
+                        }
                     }
                 }
-            }
-            else if (Cloudy == 1)
-            {
-                if (rr > 0f && rr < 0.375f)
+                else if (Cloudy == 1)
                 {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    if (rr > 0f && rr < 0.375f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallCommonFish += 1;
-                        Debug.Log("Small CommonFish");
-                    }
-                    else if (aa > 0.333333f && aa < 0.666666f)
-                    {
+                            Debug.Log("Small CommonFish");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumCommonFish += 1;
-                        Debug.Log("Medium CommonFish");
-                    }
-                    else if (aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium CommonFish");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeCommonFish += 1;
-                        Debug.Log("Large CommonFish");
+                            Debug.Log("Large CommonFish");
+                        }
                     }
-                }
-                else if(rr > 0.375f && rr < 0.6666666666666667f)
-                {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    else if (rr > 0.375f && rr < 0.6666666666666667f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallRareFish += 1;
-                        Debug.Log("Small RareFish;");
-                    }
-                    else if (aa > 0.333333f && aa < 0.666666f)
-                    {
+                            Debug.Log("Small RareFish;");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumRareFish += 1;
-                        Debug.Log("Medium RareFish;");
-                    }
-                    else if (aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium RareFish;");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeRareFish += 1;
-                        Debug.Log("Large RareFish;");
+                            Debug.Log("Large RareFish;");
+                        }
                     }
-                }
-                else if(rr > 0.6666666666666667f && rr < 0.875f)
-                {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    else if (rr > 0.6666666666666667f && rr < 0.875f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallEpicFish += 1;
-                        Debug.Log("Small EpicFish");
-                    }
-                    else if (aa > 0.333333f && aa < 0.666666f)
-                    {
+                            Debug.Log("Small EpicFish");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumEpicFish += 1;
-                        Debug.Log("Medium EpicFish");
-                    }
-                    else if (aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium EpicFish");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeEpicFish += 1;
-                        Debug.Log("Large EpicFish");
+                            Debug.Log("Large EpicFish");
+                        }
                     }
-                }
-                else if(rr > 0.875f && rr < 1f)
-                {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    else if (rr > 0.875f && rr < 1f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallMythicalFIsh += 1;
-                        Debug.Log("Small MythicalFIsh");
-                    }
-                    else if (aa > 0.333333f && aa < 0.666666f)
-                    {
+                            Debug.Log("Small MythicalFIsh");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumMythicalFIsh += 1;
-                        Debug.Log("Medium MythicalFIsh");
-                    }
-                    else if (aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium MythicalFIsh");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeMythicalFIsh += 1;
-                        Debug.Log("Large MythicalFIsh");
+                            Debug.Log("Large MythicalFIsh");
+                        }
                     }
                 }
-            }
-            else if (Rain == 1)
-            {
-                if (rr > 0f && rr < 0.375f)
+                else if (Rain == 1)
                 {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    if (rr > 0f && rr < 0.375f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallCommonFish += 1;
-                        Debug.Log("Small CommonFish");
-                    }
-                    else if (aa > 0.333333f && aa < 0.666666f)
-                    {
+                            Debug.Log("Small CommonFish");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumCommonFish += 1;
-                        Debug.Log("Medium CommonFish");
-                    }
-                    else if (aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium CommonFish");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeCommonFish += 1;
-                        Debug.Log("Large CommonFish");
+                            Debug.Log("Large CommonFish");
+                        }
                     }
-                }
-                else if(rr > 0.375f && rr < 0.6666666666666667f)
-                {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    else if (rr > 0.375f && rr < 0.6666666666666667f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallRareFish += 1;
-                        Debug.Log("Small RareFish;");
-                    }
-                    else if (aa > 0.333333f && aa < 0.666666f)
-                    {  
+                            Debug.Log("Small RareFish;");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumRareFish += 1;
-                        Debug.Log("Medium RareFish;");
-                    }
-                    else if (aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium RareFish;");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeRareFish += 1;
-                        Debug.Log("Large RareFish;");
+                            Debug.Log("Large RareFish;");
+                        }
                     }
-                }
-                else if(rr > 0.6666666666666667f && rr < 0.875f)
-                {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    else if (rr > 0.6666666666666667f && rr < 0.875f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallEpicFish += 1;
-                        Debug.Log("Small EpicFish");
-                    }
-                    else if (aa > 0.333333f && aa < 0.666666f)
-                    {
+                            Debug.Log("Small EpicFish");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumEpicFish += 1;
-                        Debug.Log("Medium EpicFish");
-                    }
-                    else if (aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium EpicFish");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeEpicFish += 1;
-                        Debug.Log("Large EpicFish");
+                            Debug.Log("Large EpicFish");
+                        }
                     }
-                }
-                else if(rr > 0.875f && rr < 1f)
-                {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    else if (rr > 0.875f && rr < 1f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallMythicalFIsh += 1;
-                        Debug.Log("Small MythicalFIsh");
-                    }
-                    else if (aa > 0.333333f && aa < 0.666666f)
-                    {
+                            Debug.Log("Small MythicalFIsh");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumMythicalFIsh += 1;
-                        Debug.Log("Medium MythicalFIsh");
-                    }
-                    else if (aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium MythicalFIsh");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeMythicalFIsh += 1;
-                        Debug.Log("Large MythicalFIsh");
+                            Debug.Log("Large MythicalFIsh");
+                        }
                     }
                 }
-            }
-            else if (Wind == 1)
-            {
-                if (rr > 0f && rr < 0.4090909090909091f)
+                else if (Wind == 1)
                 {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    if (rr > 0f && rr < 0.4090909090909091f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallCommonFish += 1;
-                        Debug.Log("Small CommonFish");
-                    }
-                    else if (aa > 0.333333f && aa < 0.666666f)
-                    {
+                            Debug.Log("Small CommonFish");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumCommonFish += 1;
-                        Debug.Log("Medium CommonFish");
-                    }
-                    else if (aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium CommonFish");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeCommonFish += 1;
-                        Debug.Log("Large CommonFish");
+                            Debug.Log("Large CommonFish");
+                        }
                     }
-                }
-                else if(rr > 0.4090909090909091f && rr < 0.7272727272727273f)
-                {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    else if (rr > 0.4090909090909091f && rr < 0.7272727272727273f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallRareFish += 1;
-                        Debug.Log("Small RareFish;");
-                    }
-                    else if (aa > 0.333333f && aa < 0.666666f)
-                    {
+                            Debug.Log("Small RareFish;");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumRareFish += 1;
-                        Debug.Log("Medium RareFish;");
-                    }
-                    else if (aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium RareFish;");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeRareFish += 1;
-                        Debug.Log("Large RareFish;");
+                            Debug.Log("Large RareFish;");
+                        }
                     }
-                }
-                else if(rr > 0.7272727272727273f && rr < 0.9545454545454546f)
-                {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    else if (rr > 0.7272727272727273f && rr < 0.9545454545454546f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallEpicFish += 1;
-                        Debug.Log("Small EpicFish");
-                    }
-                    else if (aa > 0.333333f && aa < 0.666666f)
-                    {
+                            Debug.Log("Small EpicFish");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumEpicFish += 1;
-                        Debug.Log("Medium EpicFish");
-                    }
-                    else if (aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium EpicFish");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeEpicFish += 1;
-                        Debug.Log("Large EpicFish");
+                            Debug.Log("Large EpicFish");
+                        }
                     }
-                }
-                else if(rr > 0.9545454545454546f && rr < 1f)
-                {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    else if (rr > 0.9545454545454546f && rr < 1f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallLegendaryFish += 1;
-                        Debug.Log("Small LegendaryFish");
-                    }
-                    else if (aa > 0.333333f && aa < 0.666666f)
-                    {
+                            Debug.Log("Small LegendaryFish");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumLegendaryFish += 1;
-                        Debug.Log("Medium LegendaryFish");
-                    }
-                    else if (aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium LegendaryFish");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeLegendaryFish += 1;
-                        Debug.Log("Large LegendaryFish");
+                            Debug.Log("Large LegendaryFish");
+                        }
                     }
                 }
-            }
-            else if (Storm == 1)
-            {
-                if (rr > 0f && rr < 0.5294117647058824f)
+                else if (Storm == 1)
                 {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    if (rr > 0f && rr < 0.5294117647058824f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallCommonFish += 1;
-                        Debug.Log("Small CommonFish");
-                    }
-                    else if (aa > 0.333333f && aa < 0.666666f)
-                    {
+                            Debug.Log("Small CommonFish");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumCommonFish += 1;
-                        Debug.Log("Medium CommonFish");
-                    }
-                    else if (aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium CommonFish");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeCommonFish += 1;
-                        Debug.Log("Large CommonFish");
+                            Debug.Log("Large CommonFish");
+                        }
                     }
-                }
-                else if(rr > 0.5294117647058824f && rr < 0.9411764705882353f)
-                {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    else if (rr > 0.5294117647058824f && rr < 0.9411764705882353f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallRareFish += 1;
-                        Debug.Log("Small RareFish;");
-                    }
-                    else if (aa > 0.333333f && aa < 0.666666f)
-                    {
+                            Debug.Log("Small RareFish;");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumRareFish += 1;
-                        Debug.Log("Medium RareFish;");
-                    }
-                    else if (aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium RareFish;");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeRareFish += 1;
-                        Debug.Log("Large RareFish;");
+                            Debug.Log("Large RareFish;");
+                        }
                     }
-                }
-                else if(rr > 0.9411764705882353f && rr < 1f)
-                {
-                    check = 1;
-                    if (aa > 0f && aa < 0.333333f)
+                    else if (rr > 0.9411764705882353f && rr < 1f)
                     {
+                        check = 1;
+                        if (aa > 0f && aa < 0.333333f)
+                        {
                             SmallLegendaryFish += 1;
-                        Debug.Log("Small LegendaryFish");
-                    }
-                    else if (aa > 0.333333f && aa < 0.666666f)
-                    {
+                            Debug.Log("Small LegendaryFish");
+                        }
+                        else if (aa > 0.333333f && aa < 0.666666f)
+                        {
                             MediumLegendaryFish += 1;
-                        Debug.Log("Medium LegendaryFish");
-                    }
-                    else if (aa > 0.666666f && aa < 1f)
-                    {
+                            Debug.Log("Medium LegendaryFish");
+                        }
+                        else if (aa > 0.666666f && aa < 1f)
+                        {
                             LargeLegendaryFish += 1;
-                        Debug.Log("Large LegendaryFish");
+                            Debug.Log("Large LegendaryFish");
+                        }
                     }
                 }
-            }
             }
         }
         else
