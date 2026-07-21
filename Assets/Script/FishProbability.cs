@@ -30,6 +30,16 @@ public class FishProbability : MonoBehaviour
     public int LargeLegendaryFish = 0;
 
 
+
+
+    public int FriedFish = 0;
+    public int SpicyBraisedFish = 0;
+    public int RowFish = 0;
+
+
+
+
+
     public GameObject FishReceived;
     public SunAndTime ScriptSlot;
 
